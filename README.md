@@ -17,10 +17,10 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=sarangkale" alt="GitHub Stats">
+      <img src="https://github-stats-extended.vercel.app/api?username=sarangkale" alt="GitHub Stats">
     </td>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarangkale&layout=compact" alt="Top Langs">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sarangkale&layout=compact" alt="Top Languages">
     </td>
   </tr>
 </table>
@@ -55,15 +55,16 @@
 <br><br><br>
 
 
+
 ## 🌍 Let’s Connect
-I’m always excited to collaborate on impactful projects and discuss emerging trends in the world of technology.
+I'm always excited to collaborate on impactful projects and discuss emerging trends in technology.
 <br>
-<p>
+<p align="center">
   <a href="mailto:sarangkale04@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white" width="180">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="180" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/sarang-kale-783876275/">
-    <img src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white" width="180">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="180" alt="LinkedIn">
   </a>
 </p>
 <br>
