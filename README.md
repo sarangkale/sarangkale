@@ -1,6 +1,7 @@
 # Sarang Kale
 <br>
 
+
 ## About Me
 👋 I'm Sarang Kale, a Software Engineer at Fidelity Investments and a Computer Science graduate from the University of Massachusetts Amherst Honors College, where I also minored in Mathematics. I'm passionate about building software systems, working with data, and developing technology that creates meaningful real-world impact. With experience in full-stack development, data engineering, and AI research, I enjoy solving complex problems and building solutions at the intersection of software and data.
 
@@ -55,16 +56,17 @@
 <br><br><br>
 
 
-
-## 🌍 Let’s Connect
+🌍 Let’s Connect
 I'm always excited to collaborate on impactful projects and discuss emerging trends in technology.
 <br>
 <p align="left">
-  <a href="mailto:sarangkale04@gmail.com">
+  <a href="https://sarangmkale.com">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white" width="180" alt="Portfolio">
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&to=sarangkale04@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="180" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/sarang-kale-783876275/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="180" alt="LinkedIn">
   </a>
 </p>
-<br>
