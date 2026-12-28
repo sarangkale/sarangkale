@@ -59,7 +59,7 @@
 ## 🌍 Let’s Connect
 I'm always excited to collaborate on impactful projects and discuss emerging trends in technology.
 <br>
-<p align="center">
+<p align="left">
   <a href="mailto:sarangkale04@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="180" alt="Email">
   </a>
