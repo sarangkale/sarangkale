@@ -5,12 +5,14 @@
 👋 I’m Sarang Kale, a Computer Science graduate from the University of Massachusetts Amherst Honors College, where I also completed a minor in Mathematics. I’m passionate about working with data and building software systems that turn information into meaningful, real-world impact. With experience in full-stack development, research, and data-focused work, I enjoy solving problems that sit at the intersection of software and data.
 
 ### 🌟 Highlights:
-&nbsp;&nbsp;&nbsp;&nbsp;🔬 Conducted research on Large Language Models (LLMs)  
+&nbsp;&nbsp;&nbsp;&nbsp;🔬 Conducted Research on Large Language Models (LLMs)  
 &nbsp;&nbsp;&nbsp;&nbsp;🚀 Previous Backend Developer Intern at GBCS  
 &nbsp;&nbsp;&nbsp;&nbsp;💻 Completed the Advanced Technical Interview Prep Course at CodePath  
 &nbsp;&nbsp;&nbsp;&nbsp;🌐 Participated in HackUMass 2023 (UMass Amherst 2023 Hackathon)  
 &nbsp;&nbsp;&nbsp;&nbsp;🎓 UMass Amherst Computer Science Honors College Graduate  
-&nbsp;&nbsp;&nbsp;&nbsp;💼 Currently Working Data Integration at Ahold Delhaize  
+&nbsp;&nbsp;&nbsp;&nbsp;💡 Completed Honors Thesis on AI vs. Traditional Search
+&nbsp;&nbsp;&nbsp;&nbsp;💼 Previous Data Integration Co-op at Ahold Delhaize  
+&nbsp;&nbsp;&nbsp;&nbsp;👨‍💻 Currently Working Full-Time SWE at Fidelity  
 <br>
 <table>
   <tr>
