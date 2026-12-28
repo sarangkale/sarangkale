@@ -61,12 +61,12 @@ I'm always excited to collaborate on impactful projects and discuss emerging tre
 <br>
 <p align="left">
   <a href="https://sarangmkale.com">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white&labelWidth=100" width="180" height="40" alt="Portfolio">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white&labelWidth=100" width="180" height="50" alt="Portfolio">
   </a>
   <a href="https://mail.google.com/mail/?view=cm&to=sarangkale04@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="180" height="40" alt="Email">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" width="180" height="50" alt="Email">
   </a>
   <a href="https://www.linkedin.com/in/sarang-kale-783876275/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="180" height="40" alt="LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" width="180" height="50" alt="LinkedIn">
   </a>
 </p>
