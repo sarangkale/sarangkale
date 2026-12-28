@@ -2,7 +2,7 @@
 <br>
 
 ## About Me
-👋 I’m Sarang Kale, a Computer Science graduate from the University of Massachusetts Amherst Honors College, where I also completed a minor in Mathematics. I’m passionate about working with data and building software systems that turn information into meaningful, real-world impact. With experience in full-stack development, research, and data-focused work, I enjoy solving problems that sit at the intersection of software and data.
+👋 I'm Sarang Kale, a Software Engineer at Fidelity Investments and a Computer Science graduate from the University of Massachusetts Amherst Honors College, where I also minored in Mathematics. I'm passionate about building software systems, working with data, and developing technology that creates meaningful real-world impact. With experience in full-stack development, data engineering, and AI research, I enjoy solving complex problems and building solutions at the intersection of software and data.
 
 ### 🌟 Highlights:
 &nbsp;&nbsp;&nbsp;&nbsp;🔬 Conducted Research on Large Language Models (LLMs)  
@@ -28,6 +28,10 @@
 
 
 ## 📚 Featured Projects
+### <a href="https://github.com/ShahabKiyani/Honors_Thesis_Search_Engine_Evaluation" target="_blank">Honors Thesis (Search Engine Evaluation)</a>
+- Built a semantic search engine to compare traditional and AI-enhanced information retrieval systems.
+- Evaluated retrieval quality on the BEIR Natural Questions dataset using industry-standard IR metrics.
+- Investigated tradeoffs between relevance, explainability, and user preference as part of my honors thesis for UMass Amherst on the evolution of search.
 ### <a href="https://github.com/ZainubWaqas17/when3meet-front" target="_blank">When3Meet: Group Scheduling Application</a>
 - Developed a web-based scheduling app to simplify finding common meeting times for groups.
 - Implemented Google Calendar integration for automatic availability import and heatmap visualization for overlapping time slots.
@@ -48,10 +52,6 @@
 ### <a href="https://github.com/sarangkale/EvilHangman" target="_blank">Evil Hangman</a>
 - Designed a console hangman game that maintains a list of all words in the English dictionary and continuously removes words based on the user’s guess.
 - Implemented with a vector structure and an AVL tree to search for key letters.
-### <a href="https://github.com/ShahabKiyani/Honors_Thesis_Search_Engine_Evaluation" target="_blank">Honors Thesis (Search Engine Evaluation)</a>
-- Built a semantic search engine to compare traditional and AI-enhanced information retrieval systems.
-- Evaluated retrieval quality on the BEIR Natural Questions dataset using industry-standard IR metrics.
-- Investigated tradeoffs between relevance, explainability, and user preference as part of my honors thesis for UMass Amherst on the evolution of search.
 <br><br><br>
 
 
